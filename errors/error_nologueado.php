@@ -11,7 +11,7 @@
     <link rel="stylesheet" href="../css/general.css">
     <link rel="icon" type="image/png" href="../Images/logo-negro.png">
     <link rel="icon" type="image/png" href="../Images/logo-blanco.png" media="(prefers-color-scheme:dark)">
-    <link rel="stylesheet" href="error_nologueado.scss">
+    <link rel="stylesheet" href="error_nologueado.css">
     <!-- Chrome, Firefox OS and Opera -->
     <meta name="theme-color" content="#eceff1">
     <!-- Windows Phone -->

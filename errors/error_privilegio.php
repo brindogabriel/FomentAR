@@ -6,7 +6,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
     <link rel="stylesheet" href="../css/general.css">
-    <link rel="stylesheet" href="error_nologueado.scss">
+    <link rel="stylesheet" href="error_nologueado.css">
     <!-- Chrome, Firefox OS and Opera -->
     <meta name="theme-color" content="#eceff1">
     <!-- Windows Phone -->
