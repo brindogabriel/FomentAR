@@ -32,28 +32,26 @@
 
 body {
     background-image: url("../Images/fondo.webp");
-    background-size: 100vw 100vh;
+    background-position: center;
+    background-size: cover;
     background-attachment: fixed;
     margin: 0;
+    min-height: 100vh;
 }
 
 .contenedor-login {
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
     width: 100%;
-    background-color: #fff;
+    padding: 80px 24px 24px;
 }
 
 .form-login {
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    position: absolute;
-    width: 50%;
+    width: min(500px, 100%);
     border: 2px solid;
-    padding: 10px;
+    padding: 32px 24px 24px;
     background-color: #fff;
 }
 
@@ -90,20 +88,31 @@ input {
     caret-color: var(--primary);
 }
 
-@media screen(max-width: 600px) {
+@media screen and (max-width: 600px) {
+    .contenedor-login {
+        align-items: center;
+        padding: 72px 16px 24px;
+    }
+
     .contenedor1 {
         width: 100%;
     }
+
     .form-login {
         width: 100%;
+        padding: 28px 18px 20px;
     }
+
+    .form-login h1 {
+        font-size: 1.65rem;
+        line-height: 1.2;
+        margin-bottom: 1.25rem;
+    }
+
     .contenedor-login .form-login input {
         width: 100%;
     }
-    .contenedor-login {
-        width: 90%;
-        background-color: #fff;
-    }
+
 }
 
 .contacto {
@@ -153,6 +162,15 @@ input {
     margin-top: -80px;
     margin-right: 0px;
     margin-bottom: 10%;
+}
+
+@media screen and (max-width: 600px) {
+    .contenedor-login .form-login img {
+        width: 96px;
+        height: 96px;
+        margin-top: -64px;
+        margin-bottom: 1.25rem;
+    }
 }
 
 .botones {
