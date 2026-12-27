@@ -59,7 +59,7 @@
             </div>
         </div>
         <div id="buttonerror">
-            <a href="../">¡VOLVÉ A INTENTAR!</a>
+            <a href="../index.php">¡VOLVÉ A INTENTAR!</a>
         </div>
     </div>
 

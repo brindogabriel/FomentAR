@@ -1,7 +1,7 @@
 <?php
 session_start();
 if (isset($_SESSION['usuario'])) {
-    header("location: ./pagina_principal");
+    header("location: ./pagina_principal.php");
     die();
 }
 ?>

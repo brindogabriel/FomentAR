@@ -27,7 +27,7 @@
         <div class="forbidden-sign"></div>
         <h1>Acceso restringido</h1>
         <p>No estas logueado para ingresar a esta pagina!</p>
-        <a class="btn btn-danger mt-3" href="../" role="button">Volver!</a>
+        <a class="btn btn-danger mt-3" href="../index.php" role="button">Volver!</a>
     </div>
 
     <!-- Optional JavaScript -->

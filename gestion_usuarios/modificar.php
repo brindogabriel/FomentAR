@@ -3,7 +3,7 @@ session_start();
 //error_reporting(0);
 $varsesion = $_SESSION['usuario'];
 if ($varsesion == null || $varsesion = '') {
-    header("location: ../errors/error_nologueado");
+    header("location: ../errors/error_nologueado.php");
     die();
 }
 include '../database/conexion.php';

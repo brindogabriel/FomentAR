@@ -6,7 +6,7 @@ $varsesion = $_SESSION['usuario'];
 $rol = $_SESSION['id_rol'];
 
 if ($varsesion == null || $varsesion = '') {
-    header("location: ../errors/error_nologueado");
+    header("location: ../errors/error_nologueado.php");
     die();
 }
 include "../database/conexion.php";
@@ -31,7 +31,7 @@ include "../database/conexion.php";
 
 <body>
     <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-        <a class="navbar-brand mb-0 h1" href="../pagina_principal">
+        <a class="navbar-brand mb-0 h1" href="../pagina_principal.php">
             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
                 <path d="M0 0h24v24H0z" fill="none" />
                 <path d="M4 10v7h3v-7H4zm6 0v7h3v-7h-3zM2 22h19v-3H2v3zm14-12v7h3v-7h-3zm-4.5-9L2 6v2h19V6l-9.5-5z"
@@ -46,29 +46,29 @@ include "../database/conexion.php";
         <div class="collapse navbar-collapse" id="navbarSupportedContent">
             <ul class="navbar-nav mr-auto">
                 <li class="nav-item ">
-                    <a class="nav-link" href="../pagina_principal">Inicio<span class="sr-only">(current)</span></a>
+                    <a class="nav-link" href="../pagina_principal.php">Inicio<span class="sr-only">(current)</span></a>
                 </li>
                 <li class="nav-item active">
-                    <a class='nav-link' href='./'>Todos los Clientes</a>
+                    <a class='nav-link' href='./index.php'>Todos los Clientes</a>
                 </li>
                 <li class="nav-item">
-                    <a class='nav-link' href='../eventos'>Eventos</a>
+                    <a class='nav-link' href='../eventos/index.php'>Eventos</a>
                 </li>
                 <?php
                 if ($rol == 1) {
                     echo "<li class='nav-item'>
-                        <a class='nav-link' href='../recaudacion'>Recaudacion</a>
+                        <a class='nav-link' href='../recaudacion.php'>Recaudacion</a>
                         </li>";
                 }
                 ?>
                 <li class="nav-item">
-                    <a class='nav-link' href='../reporte_errores'>Reporte Errores</a>
+                    <a class='nav-link' href='../reporte_errores.php'>Reporte Errores</a>
                 </li>
                 <?php
                 if ($rol == 1) {
                     echo "
                          <li class='nav-item'>
-                        <a class='nav-link' href='../gestion_usuarios'>Gestion de usuarios</a>
+                        <a class='nav-link' href='../gestion_usuarios/index.php'>Gestion de usuarios</a>
                         </li>";
                 }
                 ?>
@@ -80,7 +80,7 @@ include "../database/conexion.php";
                 echo $varsesion;
                 ?>
             </a>
-            <a class="btn btn-outline-danger" href="../database/cerrar_sesion" role="button">Cerrar sesión</a>
+            <a class="btn btn-outline-danger" href="../database/cerrar_sesion.php" role="button">Cerrar sesión</a>
         </div>
     </nav>
     <div class="botones">
@@ -140,8 +140,8 @@ include "../database/conexion.php";
 					<td style="text-transform:capitalize;">' . $mostrar['genero_descripcion'] . '</td>
 					<td>' . (($mostrar['num_socio']) ? $mostrar['num_socio'] : "No es socio") . '</td>
                     <td  style="display: flex;justify-content: space-between;margin: 0 auto;">
-                    <a class="btn btn-warning m-1" href="./clientes_info?id_cliente=' . $mostrar['id_cliente'] . '" data-toggle="tooltip" role="button" title="INFO"><i class="material-icons">find_in_page</i></a>
-					<a class="btn btn-warning m-1" href="../edit/modificar5?id_cliente=' . $mostrar['id_cliente'] . '" data-toggle="tooltip" role="button" title="Editar"><i class="material-icons">edit</i></a>
+                    <a class="btn btn-warning m-1" href="./clientes_info.php?id_cliente=' . $mostrar['id_cliente'] . '" data-toggle="tooltip" role="button" title="INFO"><i class="material-icons">find_in_page</i></a>
+					<a class="btn btn-warning m-1" href="../edit/modificar5.php?id_cliente=' . $mostrar['id_cliente'] . '" data-toggle="tooltip" role="button" title="Editar"><i class="material-icons">edit</i></a>
                     </td>
 
 					</tr>';
