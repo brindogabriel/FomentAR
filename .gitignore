@@ -1,1 +1,6 @@
+# Ignore Visual Studio Code files
 /.vscode
+
+# ignore environment files
+/.env
+/.env.local

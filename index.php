@@ -49,7 +49,7 @@ if (isset($_SESSION['usuario'])) {
     <div class="contenedor-login">
         <div class="form-login">
             <img src="./Images/login.ico" alt="" class="rounded-circle">
-            <form action="./database/validarlogin" method="POST" class="w-100 p-0">
+            <form action="./database/validarlogin.php" method="POST" class="w-100 p-0">
                 <h1>Bienvenido a FomentAR</h1>
                 <div class="form-group w-100">
                     <input type="text" class="form-control w-100" placeholder="Usuario" name="username" required

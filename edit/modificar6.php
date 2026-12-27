@@ -39,7 +39,7 @@ if (isset($_POST['submit'])) {
 
     //! SELECCIONAR EL ID CATEGORIA DE CADA ACTIVIDAD
     foreach ($actividades as $lista_actividades) {
-        $queryid_categoria = "SELECT cat.id_categoria, cat.categoria_detalle
+        $queryid_categoria = "SELECT cat.id_cat, cat.categoria_detalle
         FROM categorias cat
         JOIN clientes cli ON
         cli.edad BETWEEN cat.edad_inicial AND cat.edad_final
@@ -54,9 +54,9 @@ if (isset($_POST['submit'])) {
         $resultado = mysqli_query($conexion, $queryid_categoria);
         $coso2 = mysqli_fetch_array($resultado);
 
-        $id_categoria = $coso2['id_categoria'];
+        $id_cat = $coso2['id_cat'];
         //! INSERTAR NUEVAS ACTIVIDADES DEL CLIENTE
-        $query = "INSERT INTO clientes_actividad (id_cliente,id_actividad,id_categoria) VALUES ('$id_cliente','$lista_actividades','$id_categoria')";
+        $query = "INSERT INTO clientes_actividad (id_cliente,id_actividad,id_cat) VALUES ('$id_cliente','$lista_actividades','$id_cat')";
         $query_run = mysqli_query($conexion, $query);
     }
 

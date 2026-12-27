@@ -1,15 +1,11 @@
 <?php
 
-$db_host = "localhost";
+$db_host = getenv('DB_HOST') ?: 'localhost';
+$db_port = (int) (getenv('DB_PORT') ?: 3306);
+$db_name = getenv('DB_NAME') ?: 'fomentar';
+$db_user = getenv('DB_USERNAME') ?: 'root';
+$db_pass = getenv('DB_PASSWORD') ?: '';
 
-$db_user = "id20438866_root";
-$db_password = "a^_Y!n6C[vPkk8[5";
-$db_name = "id20438866_fomentar";
-
-$db_user_local = "root";
-$db_password_local = "";
-$db_name_local = "fomentar";
-
-$conexion = mysqli_connect($db_host, $db_user_local, $db_password_local, $db_name_local);
+$conexion = mysqli_connect($db_host, $db_user, $db_pass, $db_name, $db_port);
 mysqli_query($conexion, "SET CHARACTER SET utf8");
 mysqli_query($conexion, "SET NAMES utf8");

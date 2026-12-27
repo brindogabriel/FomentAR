@@ -20,9 +20,9 @@ if ($filas > 0) {
     $usuariologueado = $_SESSION['usuario'];
     $rollogueado = $_SESSION['id_rol'];
 
-    header("location: ../pagina_principal");
+    header("location: ../pagina_principal.php");
 } else {
-    header("location: ../errors/error_login");
+    header("location: ../errors/error_login.php");
 }
 
 mysqli_free_result($resultado);

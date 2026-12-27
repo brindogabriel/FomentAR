@@ -83,7 +83,386 @@ INSERT INTO `categorias` (`id_cat`, `id_actividad`, `edad_inicial`, `edad_final`
 (18, 3, 6, 10, 1, 'PRE-MINI-Voley-MIXTO	', 1, 500),
 (19, 3, 6, 10, 2, 'PRE-MINI-Voley-MIXTO	', 1, 500),
 (21, 3, 11, 12, 1, 'MINI-Voley-MIXTO', 2, 550),
-(22, 3, 11, 12, 2, 'MINI-voley-MIXTO', 2, 550);
+(
+    22,
+    3,
+    11,
+    12,
+    2,
+    'MINI-voley-MIXTO',
+    2,
+    550
+),
+(
+    23,
+    2,
+    13,
+    17,
+    1,
+    'SUB-15-FUT-FEM',
+    3,
+    600
+),
+(
+    24,
+    2,
+    13,
+    15,
+    2,
+    'SUB-15-FUT-MASC',
+    4,
+    600
+),
+(
+    25,
+    2,
+    16,
+    19,
+    2,
+    'SUB-17-FUT-MASC',
+    5,
+    650
+),
+(
+    26,
+    2,
+    18,
+    45,
+    1,
+    'PRIMERA-FUT-FEM',
+    6,
+    700
+),
+(
+    27,
+    2,
+    20,
+    45,
+    2,
+    'PRIMERA-FUT-MASC',
+    7,
+    700
+),
+(
+    28,
+    3,
+    13,
+    17,
+    1,
+    'SUB-15-VOLEY-FEM',
+    3,
+    600
+),
+(
+    29,
+    3,
+    13,
+    15,
+    2,
+    'SUB-15-VOLEY-MASC',
+    4,
+    600
+),
+(
+    30,
+    3,
+    16,
+    19,
+    2,
+    'SUB-17-VOLEY-MASC',
+    5,
+    650
+),
+(
+    31,
+    3,
+    18,
+    45,
+    1,
+    'PRIMERA-VOLEY-FEM',
+    6,
+    700
+),
+(
+    32,
+    3,
+    20,
+    45,
+    2,
+    'PRIMERA-VOLEY-MASC',
+    7,
+    700
+),
+(
+    33,
+    4,
+    6,
+    10,
+    1,
+    'PRE-MINI-PATIN-MIXTO',
+    1,
+    500
+),
+(
+    34,
+    4,
+    6,
+    10,
+    2,
+    'PRE-MINI-PATIN-MIXTO',
+    1,
+    500
+),
+(
+    35,
+    4,
+    11,
+    12,
+    1,
+    'MINI-PATIN-MIXTO',
+    2,
+    550
+),
+(
+    36,
+    4,
+    11,
+    12,
+    2,
+    'MINI-PATIN-MIXTO',
+    2,
+    550
+),
+(
+    37,
+    4,
+    13,
+    17,
+    1,
+    'SUB-15-PATIN-FEM',
+    3,
+    600
+),
+(
+    38,
+    4,
+    13,
+    15,
+    2,
+    'SUB-15-PATIN-MASC',
+    4,
+    600
+),
+(
+    39,
+    4,
+    16,
+    19,
+    2,
+    'SUB-17-PATIN-MASC',
+    5,
+    650
+),
+(
+    40,
+    4,
+    18,
+    45,
+    1,
+    'PRIMERA-PATIN-FEM',
+    6,
+    700
+),
+(
+    41,
+    4,
+    20,
+    45,
+    2,
+    'PRIMERA-PATIN-MASC',
+    7,
+    700
+),
+(
+    42,
+    5,
+    6,
+    10,
+    1,
+    'PRE-MINI-TAEKWONDO-MIXTO',
+    1,
+    500
+),
+(
+    43,
+    5,
+    6,
+    10,
+    2,
+    'PRE-MINI-TAEKWONDO-MIXTO',
+    1,
+    500
+),
+(
+    44,
+    5,
+    11,
+    12,
+    1,
+    'MINI-TAEKWONDO-MIXTO',
+    2,
+    550
+),
+(
+    45,
+    5,
+    11,
+    12,
+    2,
+    'MINI-TAEKWONDO-MIXTO',
+    2,
+    550
+),
+(
+    46,
+    5,
+    13,
+    17,
+    1,
+    'SUB-15-TAEKWONDO-FEM',
+    3,
+    600
+),
+(
+    47,
+    5,
+    13,
+    15,
+    2,
+    'SUB-15-TAEKWONDO-MASC',
+    4,
+    600
+),
+(
+    48,
+    5,
+    16,
+    19,
+    2,
+    'SUB-17-TAEKWONDO-MASC',
+    5,
+    650
+),
+(
+    49,
+    5,
+    18,
+    45,
+    1,
+    'PRIMERA-TAEKWONDO-FEM',
+    6,
+    700
+),
+(
+    50,
+    5,
+    20,
+    45,
+    2,
+    'PRIMERA-TAEKWONDO-MASC',
+    7,
+    700
+),
+(
+    51,
+    6,
+    6,
+    10,
+    1,
+    'PRE-MINI-ARTE-MIXTO',
+    1,
+    500
+),
+(
+    52,
+    6,
+    6,
+    10,
+    2,
+    'PRE-MINI-ARTE-MIXTO',
+    1,
+    500
+),
+(
+    53,
+    6,
+    11,
+    12,
+    1,
+    'MINI-ARTE-MIXTO',
+    2,
+    550
+),
+(
+    54,
+    6,
+    11,
+    12,
+    2,
+    'MINI-ARTE-MIXTO',
+    2,
+    550
+),
+(
+    55,
+    6,
+    13,
+    17,
+    1,
+    'SUB-15-ARTE-FEM',
+    3,
+    600
+),
+(
+    56,
+    6,
+    13,
+    15,
+    2,
+    'SUB-15-ARTE-MASC',
+    4,
+    600
+),
+(
+    57,
+    6,
+    16,
+    19,
+    2,
+    'SUB-17-ARTE-MASC',
+    5,
+    650
+),
+(
+    58,
+    6,
+    18,
+    45,
+    1,
+    'PRIMERA-ARTE-FEM',
+    6,
+    700
+),
+(
+    59,
+    6,
+    20,
+    45,
+    2,
+    'PRIMERA-ARTE-MASC',
+    7,
+    700
+);
 
 -- --------------------------------------------------------
 
@@ -116,7 +495,7 @@ CREATE TABLE `clientes_actividad` (
   `auto` int(11) NOT NULL,
   `id_cliente` int(11) NOT NULL,
   `id_actividad` int(11) NOT NULL,
-  `id_categoria` int(11) NOT NULL
+`id_cat` int(11) NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
 -- --------------------------------------------------------
@@ -269,7 +648,7 @@ ALTER TABLE `clientes_actividad`
   ADD PRIMARY KEY (`auto`),
   ADD KEY `idx_clientes_actividad_id_cliente` (`id_cliente`),
   ADD KEY `idx_clientes_actividad_id_actividad` (`id_actividad`),
-  ADD KEY `idx_clientes_actividad` (`id_categoria`);
+ADD KEY `idx_clientes_actividad` (`id_cat`);
 
 --
 -- Indices de la tabla `detalle_factura`
@@ -404,7 +783,7 @@ ALTER TABLE `clientes`
 -- Filtros para la tabla `clientes_actividad`
 --
 ALTER TABLE `clientes_actividad`
-  ADD CONSTRAINT `clientes_actividad_ibfk_1` FOREIGN KEY (`id_categoria`) REFERENCES `categorias` (`id_categoria`) ON DELETE CASCADE ON UPDATE CASCADE,
+ADD CONSTRAINT `clientes_actividad_ibfk_1` FOREIGN KEY (`id_cat`) REFERENCES `categorias` (`id_cat`) ON DELETE CASCADE ON UPDATE CASCADE,
   ADD CONSTRAINT `fk_clientes_actividad_actividades` FOREIGN KEY (`id_actividad`) REFERENCES `actividades` (`id_actividad`) ON DELETE CASCADE ON UPDATE CASCADE,
   ADD CONSTRAINT `fk_clientes_actividad_clientes` FOREIGN KEY (`id_cliente`) REFERENCES `clientes` (`id_cliente`) ON DELETE NO ACTION ON UPDATE NO ACTION;
 
