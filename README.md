@@ -27,7 +27,7 @@ Con FomentAR podrás:
 >  |  USUARIO 	|  CONTRASEÑA | ROL |
 >  |:-------------:|:-------------:|:-------------:|
 >  |  presidente 	|  presidente 	|  1 - presidente |	
->  |   admin	|  admin  	| 2 - admin |
+>  |   usuario	|  usuario  	| 2 - usuario |
 
 
 
